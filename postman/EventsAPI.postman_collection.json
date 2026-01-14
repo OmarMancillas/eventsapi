@@ -1,0 +1,68 @@
+{
+	"info": {
+		"_postman_id": "763f16ba-b47a-4f90-8c47-4916119ac78a",
+		"name": "EventsAPI",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "11520984"
+	},
+	"item": [
+		{
+			"name": "GET /events/{id}",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": "{{baseURL}}/events/c01710ad-f6fc-4b7a-babe-d55f56d25aa2"
+			},
+			"response": []
+		},
+		{
+			"name": "POST /events",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"title\": \"Event Title (max 100 chars)\",\n  \"description\": \"Optional description\",\n  \"start_time\": \"2026-01-15T10:00:00Z\",\n  \"end_time\": \"2026-01-15T11:00:00Z\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{baseURL}}/events"
+			},
+			"response": []
+		},
+		{
+			"name": "GET /events",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": "{{baseURL}}/events"
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "baseURL",
+			"value": "",
+			"type": "default"
+		}
+	]
+}
